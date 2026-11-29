@@ -1,7 +1,7 @@
 
 @font-face{font-family:Fraunces;src:url(/fonts/Fraunces.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:Figtree;src:url(/fonts/Figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{--paper:#FBFBF8;--ink:#1E2B45;--ink2:#4A5672;--grid:#E4EAF3;--line:#D3DBE7;--white:#fff;--focus:#3B5BDB;--tab-budget:#C4D8C6;--tab-adhd:#CFC8EE;}
+:root{--paper:#FBFBF8;--ink:#1E2B45;--ink2:#4A5672;--grid:#E4EAF3;--line:#D3DBE7;--white:#fff;--focus:#3B5BDB;--tab-budget:#C4D8C6;--tab-adhd:#CFC8EE;--tab-meal-planning:#F3CDC8;}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;
@@ -51,6 +51,9 @@ label[for='f-budget']{--c:var(--tab-budget)}
 .shop:has(#f-adhd:checked) .card:not([data-n='adhd']){display:none}
 .shop:has(#f-adhd:checked) label[for='f-adhd']{transform:translateY(0);background:var(--tab-adhd)}
 label[for='f-adhd']{--c:var(--tab-adhd)}
+.shop:has(#f-meal-planning:checked) .card:not([data-n='meal-planning']){display:none}
+.shop:has(#f-meal-planning:checked) label[for='f-meal-planning']{transform:translateY(0);background:var(--tab-meal-planning)}
+label[for='f-meal-planning']{--c:var(--tab-meal-planning)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 26px;margin-bottom:100px}
 .card{text-decoration:none;display:flex;flex-direction:column}
 .card .img{background:var(--white);border-radius:8px;overflow:hidden;aspect-ratio:1;
