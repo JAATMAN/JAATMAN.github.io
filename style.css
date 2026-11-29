@@ -1,7 +1,7 @@
 
 @font-face{font-family:Fraunces;src:url(/fonts/Fraunces.woff2) format("woff2");font-weight:300 900;font-display:swap}
 @font-face{font-family:Figtree;src:url(/fonts/Figtree.woff2) format("woff2");font-weight:300 900;font-display:swap}
-:root{--paper:#FBFBF8;--ink:#1E2B45;--ink2:#4A5672;--grid:#E4EAF3;--line:#D3DBE7;--white:#fff;--focus:#3B5BDB;}
+:root{--paper:#FBFBF8;--ink:#1E2B45;--ink2:#4A5672;--grid:#E4EAF3;--line:#D3DBE7;--white:#fff;--focus:#3B5BDB;--tab-budget:#C4D8C6;}
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--paper);color:var(--ink);font:17px/1.6 Figtree,system-ui,sans-serif;
@@ -45,7 +45,9 @@ nav a:hover{color:var(--ink)}
 .tabs label:hover{transform:translateY(2px)}
 .shop:has(#f-all:checked) label[for='f-all']{transform:translateY(0);background:var(--white)}
 .shop:has(.f:focus-visible) .tabs{outline:3px solid var(--focus);outline-offset:6px}
-
+.shop:has(#f-budget:checked) .card:not([data-n='budget']){display:none}
+.shop:has(#f-budget:checked) label[for='f-budget']{transform:translateY(0);background:var(--tab-budget)}
+label[for='f-budget']{--c:var(--tab-budget)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:34px 26px;margin-bottom:100px}
 .card{text-decoration:none;display:flex;flex-direction:column}
 .card .img{background:var(--white);border-radius:8px;overflow:hidden;aspect-ratio:1;
