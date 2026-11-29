@@ -1,4 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/"><channel><title>Budget Spreadsheets for Google Sheets &amp; Excel</title>
 <link>https://jaatman.github.io/</link><description>Automated budget spreadsheets, savings trackers and debt snowball templates for Google Sheets and Excel.</description><language>en-us</language>
-</channel></rss>
+<item><title>Budget Spreadsheet for Google Sheets &amp; Excel | Automated Monthly Budget Template</title><link>https://jaatman.github.io/p/budget-spreadsheet/1/</link><guid isPermaLink="true">https://jaatman.github.io/p/budget-spreadsheet/1/</guid>
+<pubDate>Sun, 29 Nov 2026 09:00:00 +0000</pubDate><description>An automated budget spreadsheet for Google Sheets and Excel: 12 monthly tabs, category dropdowns, annual dashboard and charts that update themselves. Easy setup guide included.</description>
+<enclosure url="https://jaatman.github.io/img/budget-spreadsheet/pin-01.jpg" type="image/jpeg" length="0"/><media:content url="https://jaatman.github.io/img/budget-spreadsheet/pin-01.jpg" medium="image" type="image/jpeg"/></item></channel></rss>
